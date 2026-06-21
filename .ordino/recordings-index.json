@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "name": "login successful login",
+      "safe_name": "login-successful-login",
+      "path": ".ordino/recordings/login-successful-login.json",
+      "summary": "Logs into SauceDemo from the base URL with a standard user credential pair and verifies the redirect lands on the inventory page.",
+      "pre_conditions": [
+        "Fresh browser session at BASE_URL",
+        "User is logged out"
+      ],
+      "post_conditions": [
+        "User is authenticated",
+        "Inventory page is visible at /inventory.html"
+      ],
+      "depends_on": [],
+      "pages_covered": [
+        "https://www.saucedemo.com/",
+        "https://www.saucedemo.com/inventory.html"
+      ],
+      "started_by": "agent",
+      "recorded_at": "2026-06-21T05:41:37.335Z",
+      "step_count": 6,
+      "status": "finalized",
+      "thumbnail_path": "d:\\ordi\\ordino-test\\.ordino\\recordings\\login-successful-login\\step-001.png"
+    }
+  ]
+}

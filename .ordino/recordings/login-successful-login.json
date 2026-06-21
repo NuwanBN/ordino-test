@@ -1,0 +1,177 @@
+{
+  "name": "login successful login",
+  "recorded_at": "2026-06-21T05:41:37.335Z",
+  "session_id": "83845800-444f-4815-a965-35c7aca93f61",
+  "project_root": "d:\\ordi\\ordino-test",
+  "status": "finalized",
+  "steps": [
+    {
+      "seq": 1,
+      "action": "navigate",
+      "timestamp": "2026-06-21T05:41:37.387Z",
+      "url": "https://www.saucedemo.com/",
+      "chosen": null,
+      "candidates": [],
+      "screenshot_after": "step-001.png",
+      "actor": "agent",
+      "navigation_trigger": "explicit"
+    },
+    {
+      "seq": 2,
+      "action": "fill",
+      "timestamp": "2026-06-21T05:41:39.727Z",
+      "text": "standard_user",
+      "chosen": {
+        "strategy": "testid_xpath",
+        "value": "username",
+        "attr": "data-test",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "testid_xpath",
+          "value": "username",
+          "attr": "data-test",
+          "strength": "strong"
+        },
+        {
+          "strategy": "testid",
+          "value": "username",
+          "attr": "data-test",
+          "strength": "strong"
+        },
+        {
+          "strategy": "role_name",
+          "value": "textbox[name=\"Username\"]",
+          "strength": "medium"
+        }
+      ],
+      "element": {
+        "role": "textbox",
+        "name": "Username",
+        "tag": "input",
+        "id": "user-name",
+        "placeholder": "Username"
+      },
+      "screenshot_after": "step-002.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 3,
+      "action": "fill",
+      "timestamp": "2026-06-21T05:41:42.124Z",
+      "text": "secret_sauce",
+      "chosen": {
+        "strategy": "testid_xpath",
+        "value": "password",
+        "attr": "data-test",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "testid_xpath",
+          "value": "password",
+          "attr": "data-test",
+          "strength": "strong"
+        },
+        {
+          "strategy": "testid",
+          "value": "password",
+          "attr": "data-test",
+          "strength": "strong"
+        },
+        {
+          "strategy": "role_name",
+          "value": "textbox[name=\"Password\"]",
+          "strength": "medium"
+        }
+      ],
+      "element": {
+        "role": "textbox",
+        "name": "Password",
+        "tag": "input",
+        "id": "password",
+        "placeholder": "Password"
+      },
+      "screenshot_after": "step-003.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 4,
+      "action": "click",
+      "timestamp": "2026-06-21T05:41:44.475Z",
+      "chosen": {
+        "strategy": "testid_xpath",
+        "value": "login-button",
+        "attr": "data-test",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "testid_xpath",
+          "value": "login-button",
+          "attr": "data-test",
+          "strength": "strong"
+        },
+        {
+          "strategy": "testid",
+          "value": "login-button",
+          "attr": "data-test",
+          "strength": "strong"
+        },
+        {
+          "strategy": "role_name",
+          "value": "textbox[name=\"login-button\"]",
+          "strength": "medium"
+        }
+      ],
+      "element": {
+        "role": "textbox",
+        "name": "login-button",
+        "tag": "input",
+        "id": "login-button"
+      },
+      "screenshot_after": "step-004.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 5,
+      "action": "navigate",
+      "timestamp": "2026-06-21T05:41:44.808Z",
+      "url": "https://www.saucedemo.com/inventory.html",
+      "chosen": null,
+      "candidates": [],
+      "screenshot_after": "step-005.png",
+      "actor": "agent",
+      "navigation_trigger": "implicit"
+    },
+    {
+      "seq": 6,
+      "action": "snapshot",
+      "timestamp": "2026-06-21T05:41:47.084Z",
+      "chosen": null,
+      "candidates": [],
+      "screenshot_after": "step-006.png",
+      "actor": "agent"
+    }
+  ],
+  "started_by": "agent",
+  "actor_summary": {
+    "human": 0,
+    "agent": 6
+  },
+  "pre_conditions": [
+    "Fresh browser session at BASE_URL",
+    "User is logged out"
+  ],
+  "post_conditions": [
+    "User is authenticated",
+    "Inventory page is visible at /inventory.html"
+  ],
+  "depends_on": [],
+  "pages_covered": [
+    "https://www.saucedemo.com/",
+    "https://www.saucedemo.com/inventory.html"
+  ],
+  "summary": "Logs into SauceDemo from the base URL with a standard user credential pair and verifies the redirect lands on the inventory page."
+}
