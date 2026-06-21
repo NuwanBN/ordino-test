@@ -24,6 +24,9 @@ jobs:
       BASE_URL: ${{ vars.BASE_URL }}
       LOGIN_USERNAME: ${{ secrets.LOGIN_USERNAME }}
       LOGIN_PASSWORD: ${{ secrets.LOGIN_PASSWORD }}
+      SAMPLE_FLOW_BASE_URL: ${{ vars.SAMPLE_FLOW_BASE_URL }}
+      SAMPLE_FLOW_EMAIL: ${{ secrets.SAMPLE_FLOW_EMAIL }}
+      SAMPLE_FLOW_PASSWORD: ${{ secrets.SAMPLE_FLOW_PASSWORD }}
       WORKERS: ${{ vars.WORKERS || '1' }}
       RETRIES: ${{ vars.RETRIES || '1' }}
     steps:
